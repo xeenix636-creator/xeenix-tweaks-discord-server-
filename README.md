@@ -1,2 +1,2 @@
-# xeeniy-tweaks-discord-server-
+# xeenix-tweaks-discord-server-
 https://discord.gg/a7jvBYSen
